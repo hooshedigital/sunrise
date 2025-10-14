@@ -1,0 +1,3 @@
+[14-Oct-2025 22:56:19 UTC] PHP Notice:  Undefined index: submit in /home/belyal/public_html/sunrise/index.php on line 21
+[14-Oct-2025 23:08:55 UTC] PHP Warning:  mysqli::__construct(): (28000/1045): Access denied for user 'your_username'@'localhost' (using password: YES) in /home/belyal/public_html/sunrise/config.php on line 9
+[14-Oct-2025 23:10:37 UTC] PHP Notice:  Undefined index: submit in /home/belyal/public_html/sunrise/index.php on line 25

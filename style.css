@@ -1,0 +1,39 @@
+/* استایل‌های قبلی... */
+
+.sun-times {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.time-card {
+    background: rgba(255,255,255,0.3);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.time-card .icon {
+    font-size: 1.5em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.time-card .time {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.location-info {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* استایل‌های قبلی باقی می‌مانند... */
