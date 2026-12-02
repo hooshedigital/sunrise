@@ -18,3 +18,8 @@ Start with static inspection and PHP syntax checks in an isolated environment. D
 
 ## Completion receipt
 Record project ID, source provenance, baseline/commit SHA, changed files, static checks/tests, security findings, deployment state and next owner decision.
+
+## Organization-wide project navigation
+
+For cross-project context, read the [HooshDigital Portfolio Catalog](https://github.com/hooshedigital/hoosh-project-catalog), especially its [machine-readable project registry](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/catalog/projects.json) and [agent onboarding contract](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/docs/AGENT_ONBOARDING.md). Use the exact project ID and repository mapping. This repository's local `AGENTS.md` remains authoritative for its specific technical and security boundaries.
+
